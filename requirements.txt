@@ -1,0 +1,7 @@
+# torch / torchvision: install the CUDA build for your GPU separately (https://pytorch.org)
+mlflow>=3.18
+scikit-learn
+optuna
+pandas
+psutil
+nvidia-ml-py
